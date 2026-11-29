@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">RoomWordsSample</string>
+    <dimen name="big_padding">16dp</dimen>
+    <string name="add_word">Add word</string>
 </resources>
