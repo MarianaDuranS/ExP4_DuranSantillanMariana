@@ -33,6 +33,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.activity.ktx)
     val appCompatVersion = "1.7.0"
     val roomVersion = "2.6.1"
     val lifecycleVersion = "2.8.7"
